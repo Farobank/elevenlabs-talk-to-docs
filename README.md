@@ -2,8 +2,9 @@
 
 > Unofficial voice-native developer docs assistant for ElevenLabs. Built on ElevenAgents, grounded in ElevenLabs' real documentation. A weekend project to supplement my application for the [Growth Generalist](https://elevenlabs.io/careers) role.
 
-**Live:** https://farobank.github.io/elevenlabs-talk-to-docs/
-**60-sec demo:** _Fill in after recording (see build plan, Task 6)._
+**Talk to it (embedded widget):** https://farobank.github.io/elevenlabs-talk-to-docs/
+**Talk to it (direct link):** https://elevenlabs.io/app/talk-to?agent_id=agent_3901ksjx78v3fx0s1jvx3xp9t7hk
+**60-sec demo:** _Fill in after recording._
 
 ## The thesis
 
